@@ -1,0 +1,56 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging/build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Local configuration 
+.env
+.env.*
+*.local
+
+# Runtime logs
+*.log
+streamlit-dashboard*.log
+
+# Streamlit local state
+.streamlit/secrets.toml
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Generated data, downloaded datasets, and benchmark outputs
+data/raw/
+data/processed/
+data/results/
+
+# Model/checkpoint artifacts
+*.joblib
+*.pkl
+*.pt
+*.pth
+*.ckpt
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
